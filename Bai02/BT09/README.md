@@ -5,7 +5,7 @@
 - **Ngành:** Công nghệ Thông tin — Trường Cao đẳng Kỹ thuật Công nghệ Nha Trang
 - **Môn / Bài:** Bài 2 - Xây dựng giao diện ứng dụng với React Native
 - **Tên ứng dụng Expo:** `FlashCardApp`
-- **Link ứng dụng Expo (`FlashCardApp`):** `https://snack.expo.dev/@nguyen2006/-flashcardapp`
+- **Link ứng dụng Expo (`FlashCardApp`):https://snack.expo.dev/@nguyen2006/-flashcardapp
 - **Đường dẫn GitHub:** `React-Native/Bai02/Bt09`
 
 ---
