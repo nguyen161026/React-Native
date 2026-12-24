@@ -3,7 +3,8 @@
 - **Môn học / Học phần:** Cơ sở dữ liệu và lưu trữ trên thiết bị di động (Bài 4 — Tối đa 10.0 điểm)
 - **Sinh viên thực hiện:** A Nguyên — Lớp `CD_CNTT18B` — Trường Cao đẳng Kỹ thuật Công nghệ Nha Trang
 - **Tên bài nộp Expo:** `SettingsApp`
-- **Link ứng dụng Expo:**https://snack.expo.dev/@nguyen2006/settingsapp?platform=android
+- **Link ứng dụng Expo:**https://snack.expo.dev/@nguyen2006/settingsapp
+- 
 
 ---
 
