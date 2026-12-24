@@ -1,7 +1,7 @@
 # NotebookApp - Bài tập 2 (Bài 4)
 
 - Tên bài nộp: **NotebookApp**
-- Link ứng dụng Expo: https://snack.expo.dev/@nguyen2006/notebookapp?platform=android
+- Link ứng dụng Expo:https://snack.expo.dev/@nguyen2006/notebookapp
 
 ## Chức năng đã thực hiện
 - Thêm, sửa, xóa, tìm kiếm ghi chú (mã, tiêu đề, nội dung, danh mục, ngày cập nhật).
